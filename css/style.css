@@ -803,6 +803,111 @@ section:nth-child(odd) .animate.scroll,
 
 }
 
+/* ================= PROJECT TIMELINE (CLONE OF JOURNEY) ================= */
+
+.projects{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    background:var(--second-bg-color);
+    padding-bottom:5rem;
+}
+
+.projects-container{
+    position:relative;
+    width:100%;
+    max-width:110rem;
+    border-left:.2rem solid var(--main-color);
+    padding-left:2rem;
+}
+
+.project-card{
+    position:relative;
+    padding-left:2rem;
+}
+
+.project-card::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:-1.1rem;
+    width:2rem;
+    height:2rem;
+    background:var(--main-color);
+    border-radius:50%;
+}
+
+/* INNER BOX SAME AS EDUCATION CONTENT */
+.project-card .content{
+    position:relative;
+    padding:1.5rem;
+    border:.2rem solid var(--main-color);
+    border-radius:.6rem;
+    margin-bottom:2rem;
+    overflow:hidden;
+}
+
+/* hover fill animation (same as journey) */
+.project-card .content::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:0;
+    width:0;
+    height:100%;
+    background:var(--second-bg-color);
+    z-index:-1;
+    transition:.5s;
+}
+
+.project-card .content:hover::before{
+    width:100%;
+}
+
+/* text styling */
+.project-card h3{
+    font-size:2rem;
+    margin-bottom:.8rem;
+}
+
+.project-card ul{
+    font-size:1.6rem;
+    padding-left:1.5rem;
+    margin-bottom:.8rem;
+}
+
+.project-card .btn{
+    display:inline-block;
+    margin-top:.5rem;
+}
+
+.project-card .tech{
+    display:block;
+    margin-top:.8rem;
+    font-size:1.4rem;
+    color:var(--main-color);
+}
+
+.home-sci{
+    z-index: 120;
+}
+
+.home-sci a{
+    z-index: 120;
+}
+/* Project buttons style */
+.projects .btn{
+    background: transparent;
+    color: var(--main-color);
+    border: .2rem solid var(--main-color);
+    transition:.3s;
+}
+
+.projects .btn:hover{
+    background: var(--main-color);
+    color: var(--bg-color);
+}
+
 
 /* BreakPoints */
 
